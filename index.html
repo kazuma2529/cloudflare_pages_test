@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>得能 信一郎 | 診療放射線技師 ポートフォリオ</title>
+    
+    <!-- Tailwind CSS (スタイリング用) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* カスタムCSS（インラインスタイル） */
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: #102a43;
+            font-weight: 700;
+            font-size: 1.875rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 4px;
+            background-color: #3182ce;
+            border-radius: 2px;
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- ナビゲーションバー -->
+    <nav class="bg-white shadow-sm fixed w-full z-50 top-0">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl text-blue-700 tracking-wider">
+                    S.TOKUNO
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-blue-600 font-medium">プロフィール</a>
+                    <a href="#skills" class="text-gray-600 hover:text-blue-600 font-medium">スキル・経験</a>
+                    <a href="#career" class="text-gray-600 hover:text-blue-600 font-medium">職歴</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 font-medium">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero-bg pt-32 pb-20 md:pt-40 md:pb-28 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 tracking-tight">
+                確かな技術と、<br class="md:hidden">患者様に寄り添う心を。
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-700 mb-10 max-w-2xl mx-auto leading-relaxed">
+                40年にわたる診療放射線技師としての経験を活かし、<br class="hidden md:block">
+                新しい環境でも医療の最前線に貢献いたします。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#about" class="bg-blue-600 text-white px-8 py-3 rounded-full font-medium hover:bg-blue-700 transition shadow-lg text-lg">
+                    プロフィールを見る
+                </a>
+                <a href="#contact" class="bg-white text-blue-600 border-2 border-blue-600 px-8 py-3 rounded-full font-medium hover:bg-blue-50 transition shadow text-lg">
+                    面談を依頼する
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- プロフィールセクション -->
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center">
+                <h2 class="section-title">プロフィール</h2>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12 mt-10">
+                <div class="w-48 h-48 md:w-64 md:h-64 bg-gray-200 rounded-full flex items-center justify-center overflow-hidden shadow-xl flex-shrink-0">
+                    <!-- 写真のプレースホルダー（ご自身の写真に差し替えてください） -->
+                    <svg class="w-24 h-24 text-gray-400" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                
+                <div class="flex-1 text-center md:text-left">
+                    <h3 class="text-3xl font-bold text-gray-900 mb-2">得能 信一郎 <span class="text-lg text-gray-500 font-normal ml-2">Tokuno Shinichiro</span></h3>
+                    <p class="text-blue-600 font-semibold text-lg mb-6">診療放射線技師 / 61歳</p>
+                    
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        長年、総合病院および地域クリニックにて診療放射線業務全般に従事してまいりました。一般X線撮影からCT、MRIなど幅広いモダリティの操作経験を持ち、常に「安全第一」と「正確な画像提供」を心がけています。
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        今年で61歳を迎えますが、気力・体力ともに充実しております。これまでの経験を活かし、即戦力として貴院の医療体制に貢献するとともに、若手スタッフへの技術伝承やサポートにも尽力したいと考えております。新しい環境での挑戦を心待ちにしています。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- スキル・経験セクション -->
+    <section id="skills" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center">
+                <h2 class="section-title">スキル・対応可能業務</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+                
+                <!-- スキルカード1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">一般X線撮影</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        胸部、腹部、骨部など、あらゆる部位の撮影において、患者様の負担を最小限に抑えつつ、診断価値の高い画像を迅速に提供します。
+                    </p>
+                </div>
+
+                <!-- スキルカード2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CT検査</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        単純CTから造影CT、3D画像構築まで対応可能。医師の読影を的確にサポートするスライス設定と被ばく低減に努めます。
+                    </p>
+                </div>
+
+                <!-- スキルカード3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6 text-blue-600">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">患者様への接遇</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        高齢者や小児、不安を抱える患者様に対し、わかりやすい説明と温かい声かけを行い、安心して検査を受けていただける環境を作ります。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 職歴セクション -->
+    <section id="career" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center">
+                <h2 class="section-title">主な職歴</h2>
+            </div>
+            
+            <div class="mt-12 relative border-l-2 border-blue-200 ml-3 md:ml-0">
+                
+                <!-- 経歴アイテム（※プレースホルダーのため適宜書き換えてください） -->
+                <div class="mb-10 ml-8 relative">
+                    <div class="absolute -left-10 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow"></div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <span class="text-sm font-bold text-blue-600 mb-1 block">1985年4月 - 2005年3月</span>
+                        <h3 class="text-lg font-bold text-gray-900">〇〇総合病院 放射線科</h3>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            新卒として入職。救急医療を含む多忙な現場で、一般撮影、透視、CT検査など放射線技師としての基礎から応用までを徹底的に習得。当直業務や後輩指導にも従事。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mb-10 ml-8 relative">
+                    <div class="absolute -left-10 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow"></div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100">
+                        <span class="text-sm font-bold text-blue-600 mb-1 block">2005年4月 - 現在</span>
+                        <h3 class="text-lg font-bold text-gray-900">医療法人社団 △△クリニック</h3>
+                        <p class="mt-2 text-gray-600 text-sm">
+                            地域密着型のクリニックにて、X線撮影およびCT検査をメインに担当。患者様とのコミュニケーションを重視し、地域医療に貢献。機器の保守管理やフィルムレス化（PACS導入）の推進リーダーも務める。
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="py-20 px-4 bg-blue-900 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">採用に関するお問い合わせ</h2>
+            <p class="text-blue-200 mb-10 max-w-2xl mx-auto">
+                最後までご覧いただきありがとうございます。面接の機会をいただけますと幸いです。履歴書および職務経歴書の詳細データにつきましては、下記よりご連絡ください。
+            </p>
+            
+            <div class="bg-white rounded-2xl p-8 max-w-lg mx-auto shadow-2xl text-gray-800">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('※これはデモ用のフォームです。実際には送信されません。');">
+                    <div class="mb-5 text-left">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">貴社名 / 医療機関名</label>
+                        <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50" placeholder="例: 〇〇病院">
+                    </div>
+                    <div class="mb-5 text-left">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">ご担当者様名</label>
+                        <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50" placeholder="例: 山田 太郎">
+                    </div>
+                    <div class="mb-5 text-left">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">メールアドレス</label>
+                        <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50" placeholder="info@example.com">
+                    </div>
+                    <div class="mb-6 text-left">
+                        <label class="block text-sm font-bold text-gray-700 mb-2">メッセージ</label>
+                        <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50" placeholder="面談のご希望日程などをご記入ください"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition duration-300">
+                        メッセージを送信する
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>&copy; 2026 Shinichiro Tokuno. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
